@@ -1,0 +1,31 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log
+pnpm-lock.yaml
+
+# Vite build
+/dist
+/frontend/dist
+
+# Backend
+/backend/node_modules
+/backend/uploads
+/backend/.env
+/backend/.env.local
+
+# Frontend
+/frontend/node_modules
+/frontend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
